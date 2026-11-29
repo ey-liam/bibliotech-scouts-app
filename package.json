@@ -1,7 +1,7 @@
 {
   "name": "bibliotech-scout-app",
-  "version": "4.4.0",
-  "versionLabel": "4.4.0 Mobile - Web 10.4.0 (28/11/2026)",
+  "version": "4.5.0",
+  "versionLabel": "4.5.0 Mobile - Web 10.5.0 (29/11/2026)",
   "private": true,
   "description": "Aplicación Android de BiblioTech Scout: biblioteca scout offline con contenido actualizable.",
   "scripts": {

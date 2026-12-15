@@ -2,7 +2,7 @@
 
 Aplicación oficial para **teléfonos y tablets Android** de **BiblioTech Scout**, diseñada para consultar manuales, reglamentos, progresiones, trámites y documentos oficiales del escultismo (ASMAC y World Scouting WOSM) incluso en campamentos y actividades sin acceso a internet.
 
-- **Versión actual:** `5.0.0` (`versionCode 56`) — `5.0.0 Mobile - Web 11.0.0 (14/12/2026)`
+- **Versión actual:** `5.1.0` (`versionCode 57`) — `5.1.0 Mobile - Web 11.1.0 (15/12/2026)`
 - **Creador:** Liam Durán · Comunidad de Caminantes · Provincia Tláhuac-Xochimilco · **Contacto:** `rdc.tlxh@gmail.com`
 - **Descarga oficial del APK:** [GitHub Releases (`bibliotech-scouts-app`)](https://github.com/ey-liam/bibliotech-scouts-app/releases/latest)
 
@@ -37,7 +37,7 @@ La app adapta automáticamente sus superficies, tarjetas, tipografía y lector P
 | **App y Estado (`OTA y Diagnóstico`)** | Verifica la versión instalada del APK, el commit web sincronizado, conectividad, cantidad de documentos guardados, actualización en segundo plano (`Actualizar web y contenido ahora`), revisión de APK nuevo y diagnóstico del banco offline. | ![Estado offline y verificación de datos en la app](docs/screenshots/app-estado-offline.png) |
 | **Vista Adaptada para Tablet Android** | Aprovecha pantallas medianas y grandes con diseño de catálogo amplio, barra superior completa y panel gestor lateral/modal cómodo para consulta grupal o de dirigentes. | ![BiblioTech Scout APK en Tablet Android](docs/screenshots/app-tablet.png) |
 
-*(Dentro de la app dispones de los **6 espacios principales**: **Inicio**, **Biblioteca**, **Guía y Ejes**, **Skills**, **Editor de archivos** y **Comunidad**, además de **¿Qué es BiblioTech?** y soporte en el **Menú**).*
+*(Dentro de la app dispones de los **8 espacios principales**: **Inicio**, **Guía**, **Biblioteca**, **Ejes Temáticos**, **Skills**, **Editor de archivos**, **Agentes de Cambio** y **La Fogata**, además de **¿Qué es BiblioTech?** y soporte en el **Menú**).*
 
 ---
 

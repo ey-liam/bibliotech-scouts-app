@@ -518,7 +518,7 @@
             <div class="bt-app-actions">
               <button type="button" class="bt-btn bt-primary" id="bt-update">Actualizar web y contenido ahora</button>
               <button type="button" class="bt-btn bt-secondary" id="bt-check-app">Buscar actualización de APK</button>
-              <button type="button" class="bt-btn bt-secondary" id="bt-verify-offline">Verificar preguntas sin conexión</button>
+              <button type="button" class="bt-btn bt-secondary" id="bt-verify-offline">Verificar estado offline</button>
             </div>
             <p class="bt-app-status" id="bt-app-status" role="status"></p>
             <div class="bt-app-card bt-native-changelog-card">
@@ -1276,7 +1276,7 @@
       const span = document.createElement("span");
       span.textContent = entries.length
         ? "Disponibles aunque no tengas internet."
-        : "Las preguntas y el texto ya funcionan sin conexión.";
+        : "Descarga manuales o guías para abrir los PDFs sin internet.";
       storage.append(strong, span);
     }
 
@@ -2607,7 +2607,7 @@ draw();
         ? `Todo listo sin conexión · ${parts.join(" · ")}`
         : `Revisión parcial · ${parts.join(" · ")}`;
     setAppStatus(message);
-    if (manual) toast(ok === checks.length ? "Preguntas y textos disponibles sin conexión" : "Algunos datos no se pudieron leer");
+    if (manual) toast(ok === checks.length ? "Estado offline verificado correctamente" : "Algunos datos no se pudieron leer");
     return ok === checks.length;
   }
 

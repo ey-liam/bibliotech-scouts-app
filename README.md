@@ -2,7 +2,7 @@
 
 Aplicación oficial para **teléfonos y tablets Android** de **BiblioTech Scout**, diseñada para consultar manuales, reglamentos, progresiones, trámites y documentos oficiales del escultismo (ASMAC y World Scouting WOSM) incluso en campamentos y actividades sin acceso a internet.
 
-- **Versión actual:** `6.1.0` (`versionCode 63`) — `6.1.0 Mobile - Web 12.1.0 (24/12/2026)`
+- **Versión actual:** `6.1.1` (`versionCode 64`) — `6.1.1 Mobile - Web 12.1.1 (24/12/2026)`
 - **Creador:** Liam Durán · Comunidad de Caminantes · Provincia Tláhuac-Xochimilco · **Contacto:** `rdc.tlxh@gmail.com`
 - **Descarga oficial del APK:** [GitHub Releases (`bibliotech-scouts-app`)](https://github.com/ey-liam/bibliotech-scouts-app/releases/latest)
 
@@ -32,7 +32,7 @@ La app adapta automáticamente sus superficies, tarjetas, tipografía y lector P
 
 | Apartado / Pantalla | Qué es y qué puedes hacer ahí | Captura |
 | :--- | :--- | :---: |
-| **Consultas Offline (`Buscador`)** | Pregunta cualquier duda scout o filtra por sección (*Manada*, *Tropa*, *Comunidad*, *Clan*, etc.) sobre las `21,316` preguntas y respuestas empaquetadas sin depender de datos móviles, con lectura en voz alta, nomenclatura oficial y citas documentales cruzadas. | ![Consulta offline en teléfono Android](docs/screenshots/app-consulta-movil.png) |
+| **Consultas Offline (`Buscador`)** | Pregunta cualquier duda scout o filtra por sección (*Manada*, *Tropa*, *Comunidad*, *Clan*, etc.) sobre las `21,321` preguntas y respuestas empaquetadas sin depender de datos móviles, con lectura en voz alta, nomenclatura oficial y citas documentales cruzadas. | ![Consulta offline en teléfono Android](docs/screenshots/app-consulta-movil.png) |
 | **Mi Biblioteca — Explorar Catálogo** | Abre el gestor nativo desde el menú móvil o el botón flotante para buscar entre los `883` documentos oficiales, filtrar por categoría/subcategoría/sección y descargar archivos individuales o en bloques de `25` para llevarlos sin conexión. | ![Gestor de descargas offline en teléfono](docs/screenshots/app-panel-descargas.png) |
 | **App y Estado (`OTA y Diagnóstico`)** | Verifica la versión instalada del APK, el commit web sincronizado, conectividad, cantidad de documentos guardados, actualización en segundo plano (`Actualizar web y contenido ahora`), revisión de APK nuevo y diagnóstico del banco offline. | ![Estado offline y verificación de datos en la app](docs/screenshots/app-estado-offline.png) |
 | **Vista Adaptada para Tablet Android** | Aprovecha pantallas medianas y grandes con diseño de catálogo amplio, barra superior completa y panel gestor lateral/modal cómodo para consulta grupal o de dirigentes. | ![BiblioTech Scout APK en Tablet Android](docs/screenshots/app-tablet.png) |
@@ -45,7 +45,7 @@ La app adapta automáticamente sus superficies, tarjetas, tipografía y lector P
 
 A diferencia de consultar la página web cuando requiere red constante, la **App Android (APK)** integra capacidades nativas específicas:
 
-1. **Banco de `21,293` preguntas 100% sin conexión (`data/` empaquetado):** El buscador completo (`5,365` base, `101` `faq_v3`, `15,828` `faq_v4`, `105` temas de base de conocimiento y fragmentos de lectura) y las `883` portadas JPG oficiales viven dentro del APK desde el primer arranque.
+1. **Banco de `21,321` preguntas 100% sin conexión (`data/` empaquetado):** El buscador completo (`5,365` base, `106` `faq_v3`, `15,850` `faq_v4`, `125` temas de base de conocimiento y fragmentos de lectura) y las `883` portadas JPG oficiales viven dentro del APK desde el primer arranque.
 2. **Descarga local persistente de hasta `883` documentos oficiales (`Mi biblioteca`):** Permite bajar PDFs, hojas Excel y documentos oficiales en almacenamiento interno mediante `@capacitor/filesystem`, seleccionando archivos uno por uno o en bloques de `25`.
 3. **Lector PDF nativo integrado (`PdfViewerPlugin.java`) + Visor streaming HD en línea:** Renderiza páginas descargadas sin conexión con Android `PdfRenderer` (protegido contra desbordamiento de memoria en páginas gigantes), y para archivos pesados en línea (`50–300+ MB`) antes de descargarlos ofrece vista previa inmediata página por página mediante streaming HTTP 206.
 4. **Visor de hojas de cálculo Excel offline y exportación CSV:** Filtra tablas y exporta vistas directamente desde el almacenamiento interno de la app.

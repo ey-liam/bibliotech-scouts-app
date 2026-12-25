@@ -1,0 +1,21 @@
+// Prioriza Google Maven y el mirror oficial de Google para Maven Central
+// en todos los subproyectos (incluidos plugins Capacitor en node_modules)
+// para evitar limites HTTP 429 de repo.maven.apache.org en GitHub Actions.
+def googleCentralMirror = "https://maven-central.storage-download.googleapis.com/maven2/"
+
+gradle.beforeProject { proj ->
+    proj.buildscript.repositories {
+        google()
+        maven {
+            name = "GoogleMavenCentralMirror"
+            url = uri(googleCentralMirror)
+        }
+    }
+    proj.repositories {
+        google()
+        maven {
+            name = "GoogleMavenCentralMirror"
+            url = uri(googleCentralMirror)
+        }
+    }
+}

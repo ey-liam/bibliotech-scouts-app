@@ -94,7 +94,7 @@
         addListener: async () => ({ remove() {} }),
       },
       App: {
-        getInfo: async () => ({ version: "6.1.1", build: "64" }),
+        getInfo: async () => ({ version: "6.2.0", build: "65" }),
         addListener: async () => ({ remove() {} }),
         exitApp: () => {},
       },
